@@ -1,0 +1,64 @@
+[
+  {
+    "family": "western_existing_infrastructure_axis",
+    "waypoints": [
+      "Mumbai",
+      "Panvel",
+      "Pune",
+      "Satara",
+      "Kolhapur",
+      "Belagavi",
+      "Hubballi",
+      "Tumakuru",
+      "Bengaluru"
+    ],
+    "city_centre_polyline_km": 887.6,
+    "terrain_samples": 892,
+    "land_mask_sample_fraction": 0.9944,
+    "valid_elevation_fraction": 0.9899,
+    "elevation_min_m": 0.0,
+    "elevation_max_m": 1000.1,
+    "total_absolute_ground_change_m": 12478.6,
+    "ground_elevation_p95_m": 895.8,
+    "segment_lengths_km": {
+      "Mumbai–Panvel": 27.6,
+      "Panvel–Pune": 93.1,
+      "Pune–Satara": 93.9,
+      "Satara–Kolhapur": 112.4,
+      "Kolhapur–Belagavi": 98.2,
+      "Belagavi–Hubballi": 87.9,
+      "Hubballi–Tumakuru": 307.9,
+      "Tumakuru–Bengaluru": 66.7
+    }
+  },
+  {
+    "family": "inland_eastern_hypothesis",
+    "waypoints": [
+      "Mumbai",
+      "Panvel",
+      "Pune",
+      "Solapur",
+      "Vijayapura",
+      "Hubballi",
+      "Tumakuru",
+      "Bengaluru"
+    ],
+    "city_centre_polyline_km": 1002.5,
+    "terrain_samples": 1007,
+    "land_mask_sample_fraction": 0.995,
+    "valid_elevation_fraction": 0.9911,
+    "elevation_min_m": 0.0,
+    "elevation_max_m": 954.9,
+    "total_absolute_ground_change_m": 9208.6,
+    "ground_elevation_p95_m": 869.7,
+    "segment_lengths_km": {
+      "Mumbai–Panvel": 27.6,
+      "Panvel–Pune": 93.1,
+      "Pune–Solapur": 236.3,
+      "Solapur–Vijayapura": 95.7,
+      "Vijayapura–Hubballi": 175.3,
+      "Hubballi–Tumakuru": 307.9,
+      "Tumakuru–Bengaluru": 66.7
+    }
+  }
+]

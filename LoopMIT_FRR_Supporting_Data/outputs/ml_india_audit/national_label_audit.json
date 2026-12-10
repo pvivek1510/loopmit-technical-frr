@@ -1,0 +1,66 @@
+{
+  "source_pbf": "Geofabrik India OSM extract, local work/data/india-latest.osm.pbf",
+  "source_sha256": "0867ed1635e3d8ea74169657c02ef1c42fc91a87935e11a3bd6c8e5465c18a4f",
+  "counts_by_band_label": {
+    "central:bridge_tagged": {
+      "ways": 9077,
+      "km": 648.19
+    },
+    "central:surface_proxy": {
+      "ways": 16230,
+      "km": 51714.824
+    },
+    "central:tunnel": {
+      "ways": 126,
+      "km": 37.982
+    },
+    "east:bridge_tagged": {
+      "ways": 5650,
+      "km": 482.565
+    },
+    "east:surface_proxy": {
+      "ways": 11338,
+      "km": 29957.647
+    },
+    "east:tunnel": {
+      "ways": 211,
+      "km": 112.884
+    },
+    "west:bridge_tagged": {
+      "ways": 4623,
+      "km": 392.788
+    },
+    "west:surface_proxy": {
+      "ways": 8321,
+      "km": 27148.098
+    },
+    "west:tunnel": {
+      "ways": 374,
+      "km": 295.554
+    }
+  },
+  "one_degree_cells_by_label": {
+    "surface_proxy": 291,
+    "tunnel": 106,
+    "bridge_tagged": 286
+  },
+  "bridge_tag_values": {
+    "yes": 19198,
+    "viaduct": 108,
+    "low_water_crossing": 1,
+    "abandoned": 1,
+    "construction": 35,
+    "movable": 1,
+    "y\u00e4": 1,
+    "cantilever": 2,
+    "boardwalk": 3,
+    "path": 1,
+    "1": 1
+  },
+  "tunnel_tag_values": {
+    "yes": 699,
+    "building_passage": 11,
+    "culvert": 1
+  },
+  "warning": "Unlabelled is not confirmed surface; bridge tag is not synonymous with viaduct; OSM completeness varies by region."
+}

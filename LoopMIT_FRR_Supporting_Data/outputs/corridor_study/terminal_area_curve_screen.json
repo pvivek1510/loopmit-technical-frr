@@ -1,0 +1,90 @@
+{
+  "anchors": [
+    {
+      "label": "BKC metro interchange area point; not Hyperloop station site",
+      "osm_id": 5221297179,
+      "lon": 72.8546797,
+      "lat": 19.0606629
+    },
+    {
+      "label": "Yelahanka Junction area point; not Hyperloop station site",
+      "osm_id": 338274462,
+      "lon": 77.5918938,
+      "lat": 13.1050067
+    }
+  ],
+  "results": [
+    {
+      "key": "western_s0",
+      "length_km": 887.0,
+      "minimum_radius_km": 66.83,
+      "required_radius_km": 25.69,
+      "maximum_waypoint_deviation_km": 0.0,
+      "outside_land_mask_spans": [
+        {
+          "from_km": 9.04,
+          "to_km": 13.12,
+          "sampled_length_km": 4.08,
+          "mid_lon": 72.95515,
+          "mid_lat": 19.03671
+        }
+      ],
+      "land_mask_fraction": 0.995,
+      "radius_screen_pass": true
+    },
+    {
+      "key": "western_s200",
+      "length_km": 880.9,
+      "minimum_radius_km": 105.23,
+      "required_radius_km": 25.69,
+      "maximum_waypoint_deviation_km": 7.4,
+      "outside_land_mask_spans": [
+        {
+          "from_km": 9.79,
+          "to_km": 12.71,
+          "sampled_length_km": 2.92,
+          "mid_lon": 72.95903,
+          "mid_lat": 19.04784
+        }
+      ],
+      "land_mask_fraction": 0.997,
+      "radius_screen_pass": true
+    },
+    {
+      "key": "inland_s0",
+      "length_km": 1022.0,
+      "minimum_radius_km": 46.12,
+      "required_radius_km": 25.69,
+      "maximum_waypoint_deviation_km": 0.0,
+      "outside_land_mask_spans": [
+        {
+          "from_km": 10.04,
+          "to_km": 13.07,
+          "sampled_length_km": 3.03,
+          "mid_lon": 72.95955,
+          "mid_lat": 19.04328
+        }
+      ],
+      "land_mask_fraction": 0.9967,
+      "radius_screen_pass": true
+    },
+    {
+      "key": "inland_s200",
+      "length_km": 1015.4,
+      "minimum_radius_km": 56.73,
+      "required_radius_km": 25.69,
+      "maximum_waypoint_deviation_km": 9.4,
+      "outside_land_mask_spans": [
+        {
+          "from_km": 8.85,
+          "to_km": 14.74,
+          "sampled_length_km": 5.89,
+          "mid_lon": 72.94506,
+          "mid_lat": 19.00021
+        }
+      ],
+      "land_mask_fraction": 0.993,
+      "radius_screen_pass": true
+    }
+  ]
+}

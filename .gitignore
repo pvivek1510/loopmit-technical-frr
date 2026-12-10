@@ -1,0 +1,14 @@
+.venv/
+build/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+LoopMIT_FRR_Supporting_Data/work/data/
+LoopMIT_FRR_Supporting_Data/work/pydeps/
+*.osm.pbf
+*.aux
+*.log
+*.out
+*.toc

@@ -1,0 +1,20 @@
+{
+  "route_length_km": 848.6,
+  "sample_count": 602,
+  "assumed_reference_speed_kmh": 700,
+  "assumed_unbanked_lateral_acceleration_g": 0.15,
+  "required_radius_km": 25.69,
+  "sampled_local_radius_min_km": 3.36,
+  "sampled_local_radius_p05_km": 32.26,
+  "sampled_interior_points_below_reference_radius": 21,
+  "sampled_interior_points_tested": 600,
+  "fraction_below_reference_radius": 0.035,
+  "screening_profile_max_grade_percent": 2.15,
+  "status": "FAILS reference-speed radius screen; path must be redesigned",
+  "caveats": [
+    "Radius estimated from 0.01-degree-derived sampled/smoothed polyline, not fitted engineering arcs",
+    "0.15g is a conservative unbanked lateral-acceleration scenario; banking needs separate design",
+    "Vertical profile is illustrative; clearance, earthworks and support heights not optimized",
+    "No land, settlements, protected areas, hydrology, geology or groundwater checks"
+  ]
+}

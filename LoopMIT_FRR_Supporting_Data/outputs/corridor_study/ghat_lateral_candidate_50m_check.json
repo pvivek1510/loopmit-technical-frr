@@ -1,0 +1,19 @@
+{
+  "section": "inland -6km offset 50m resampling",
+  "max_cover_m": 300,
+  "result": {
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "runtime_s": 3.8,
+    "node_spacing_km": 0.05,
+    "sample_count": 589,
+    "covered_node_count": 311,
+    "covered_node_spacing_sum_km": 15.55,
+    "mode_changes": 6,
+    "independent_check": true,
+    "max_abs_grade_percent": 10.0,
+    "max_up_g": 0.06,
+    "max_down_g": 0.12,
+    "minimum_envelope_margin_m": 0.0
+  }
+}

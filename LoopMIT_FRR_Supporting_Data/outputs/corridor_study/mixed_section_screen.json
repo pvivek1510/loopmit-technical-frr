@@ -1,0 +1,830 @@
+{
+  "scenarios": {
+    "conservative": {
+      "max_cut_m": 3,
+      "max_elevated_support_m": 25,
+      "min_tunnel_roof_cover_m": 20
+    },
+    "base": {
+      "max_cut_m": 5,
+      "max_elevated_support_m": 40,
+      "min_tunnel_roof_cover_m": 10
+    },
+    "permissive": {
+      "max_cut_m": 10,
+      "max_elevated_support_m": 60,
+      "min_tunnel_roof_cover_m": 5
+    }
+  },
+  "classification_definitions": "2m assumed outer radius; surface if underside-ground is between -max_cut and 5m; elevated if 5m to max support; tunnel proxy if roof cover >= min cover; otherwise redesign/review. No geology/land feasibility.",
+  "results": {
+    "western_s0": {
+      "chainage_length_km": 887.0,
+      "assumed_outer_radius_m": 2,
+      "mumbai_review_zone_km": [
+        5,
+        20
+      ],
+      "base_counts_1km_samples": {
+        "unresolved": 16,
+        "surface/cut proxy": 165,
+        "elevated proxy": 467,
+        "covered-ground proxy": 133,
+        "redesign/review": 107
+      },
+      "total_proxy_runs": 292,
+      "shorter_than_5km_run_samples": 411,
+      "stable_identical_class_in_all_3_scenarios_samples": 586,
+      "stable_fraction_of_known_nonreview_samples": 0.672,
+      "base_runs_at_least_5km": [
+        {
+          "label": "elevated proxy",
+          "start_km": 0.0,
+          "end_km": 5.0,
+          "length_samples": 5
+        },
+        {
+          "label": "unresolved",
+          "start_km": 5.0,
+          "end_km": 21.0,
+          "length_samples": 16
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 21.0,
+          "end_km": 34.0,
+          "length_samples": 13
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 50.0,
+          "end_km": 59.0,
+          "length_samples": 9
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 60.0,
+          "end_km": 65.0,
+          "length_samples": 5
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 65.0,
+          "end_km": 72.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 72.0,
+          "end_km": 79.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 88.0,
+          "end_km": 93.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 103.0,
+          "end_km": 116.0,
+          "length_samples": 13
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 123.0,
+          "end_km": 131.0,
+          "length_samples": 8
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 138.0,
+          "end_km": 145.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 159.0,
+          "end_km": 164.0,
+          "length_samples": 5
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 164.0,
+          "end_km": 169.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 169.0,
+          "end_km": 182.0,
+          "length_samples": 13
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 187.0,
+          "end_km": 192.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 197.0,
+          "end_km": 202.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 204.0,
+          "end_km": 210.0,
+          "length_samples": 6
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 221.0,
+          "end_km": 226.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 226.0,
+          "end_km": 234.0,
+          "length_samples": 8
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 239.0,
+          "end_km": 247.0,
+          "length_samples": 8
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 259.0,
+          "end_km": 265.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 286.0,
+          "end_km": 291.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 306.0,
+          "end_km": 318.0,
+          "length_samples": 12
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 319.0,
+          "end_km": 324.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 329.0,
+          "end_km": 337.0,
+          "length_samples": 8
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 340.0,
+          "end_km": 345.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 345.0,
+          "end_km": 353.0,
+          "length_samples": 8
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 358.0,
+          "end_km": 372.0,
+          "length_samples": 14
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 387.0,
+          "end_km": 392.0,
+          "length_samples": 5
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 396.0,
+          "end_km": 402.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 424.0,
+          "end_km": 429.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 432.0,
+          "end_km": 439.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 445.0,
+          "end_km": 454.0,
+          "length_samples": 9
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 456.0,
+          "end_km": 467.0,
+          "length_samples": 11
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 477.0,
+          "end_km": 488.0,
+          "length_samples": 11
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 495.0,
+          "end_km": 500.0,
+          "length_samples": 5
+        },
+        {
+          "label": "surface/cut proxy",
+          "start_km": 504.0,
+          "end_km": 510.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 513.0,
+          "end_km": 523.0,
+          "length_samples": 10
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 526.0,
+          "end_km": 532.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 537.0,
+          "end_km": 543.0,
+          "length_samples": 6
+        },
+        {
+          "label": "surface/cut proxy",
+          "start_km": 543.0,
+          "end_km": 549.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 549.0,
+          "end_km": 554.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 563.0,
+          "end_km": 569.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 581.0,
+          "end_km": 591.0,
+          "length_samples": 10
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 599.0,
+          "end_km": 612.0,
+          "length_samples": 13
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 618.0,
+          "end_km": 626.0,
+          "length_samples": 8
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 632.0,
+          "end_km": 640.0,
+          "length_samples": 8
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 644.0,
+          "end_km": 651.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 655.0,
+          "end_km": 661.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 669.0,
+          "end_km": 679.0,
+          "length_samples": 10
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 688.0,
+          "end_km": 693.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 694.0,
+          "end_km": 707.0,
+          "length_samples": 13
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 714.0,
+          "end_km": 721.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 730.0,
+          "end_km": 739.0,
+          "length_samples": 9
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 763.0,
+          "end_km": 769.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 773.0,
+          "end_km": 782.0,
+          "length_samples": 9
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 804.0,
+          "end_km": 811.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 815.0,
+          "end_km": 828.0,
+          "length_samples": 13
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 831.0,
+          "end_km": 841.0,
+          "length_samples": 10
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 852.0,
+          "end_km": 858.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 872.0,
+          "end_km": 880.0,
+          "length_samples": 8
+        }
+      ],
+      "all_scenario_counts": {
+        "conservative": {
+          "unresolved": 16,
+          "surface/cut proxy": 133,
+          "elevated proxy": 364,
+          "covered-ground proxy": 89,
+          "redesign/review": 286
+        },
+        "base": {
+          "unresolved": 16,
+          "surface/cut proxy": 165,
+          "elevated proxy": 467,
+          "covered-ground proxy": 133,
+          "redesign/review": 107
+        },
+        "permissive": {
+          "unresolved": 16,
+          "surface/cut proxy": 197,
+          "elevated proxy": 496,
+          "covered-ground proxy": 171,
+          "redesign/review": 8
+        }
+      }
+    },
+    "inland_s0": {
+      "chainage_length_km": 1021.0,
+      "assumed_outer_radius_m": 2,
+      "mumbai_review_zone_km": [
+        5,
+        20
+      ],
+      "base_counts_1km_samples": {
+        "unresolved": 16,
+        "surface/cut proxy": 186,
+        "elevated proxy": 658,
+        "covered-ground proxy": 67,
+        "redesign/review": 95
+      },
+      "total_proxy_runs": 261,
+      "shorter_than_5km_run_samples": 379,
+      "stable_identical_class_in_all_3_scenarios_samples": 798,
+      "stable_fraction_of_known_nonreview_samples": 0.793,
+      "base_runs_at_least_5km": [
+        {
+          "label": "unresolved",
+          "start_km": 5.0,
+          "end_km": 21.0,
+          "length_samples": 16
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 21.0,
+          "end_km": 36.0,
+          "length_samples": 15
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 45.0,
+          "end_km": 50.0,
+          "length_samples": 5
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 57.0,
+          "end_km": 63.0,
+          "length_samples": 6
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 66.0,
+          "end_km": 72.0,
+          "length_samples": 6
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 85.0,
+          "end_km": 90.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 107.0,
+          "end_km": 118.0,
+          "length_samples": 11
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 121.0,
+          "end_km": 128.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 136.0,
+          "end_km": 144.0,
+          "length_samples": 8
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 150.0,
+          "end_km": 156.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 157.0,
+          "end_km": 166.0,
+          "length_samples": 9
+        },
+        {
+          "label": "surface/cut proxy",
+          "start_km": 169.0,
+          "end_km": 175.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 175.0,
+          "end_km": 191.0,
+          "length_samples": 16
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 196.0,
+          "end_km": 201.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 209.0,
+          "end_km": 214.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 216.0,
+          "end_km": 223.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 248.0,
+          "end_km": 256.0,
+          "length_samples": 8
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 260.0,
+          "end_km": 265.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 267.0,
+          "end_km": 273.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 276.0,
+          "end_km": 281.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 293.0,
+          "end_km": 304.0,
+          "length_samples": 11
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 313.0,
+          "end_km": 325.0,
+          "length_samples": 12
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 331.0,
+          "end_km": 338.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 342.0,
+          "end_km": 347.0,
+          "length_samples": 5
+        },
+        {
+          "label": "surface/cut proxy",
+          "start_km": 352.0,
+          "end_km": 359.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 359.0,
+          "end_km": 370.0,
+          "length_samples": 11
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 377.0,
+          "end_km": 409.0,
+          "length_samples": 32
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 413.0,
+          "end_km": 423.0,
+          "length_samples": 10
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 426.0,
+          "end_km": 432.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 442.0,
+          "end_km": 454.0,
+          "length_samples": 12
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 456.0,
+          "end_km": 467.0,
+          "length_samples": 11
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 475.0,
+          "end_km": 481.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 483.0,
+          "end_km": 489.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 499.0,
+          "end_km": 524.0,
+          "length_samples": 25
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 532.0,
+          "end_km": 559.0,
+          "length_samples": 27
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 572.0,
+          "end_km": 578.0,
+          "length_samples": 6
+        },
+        {
+          "label": "covered-ground proxy",
+          "start_km": 579.0,
+          "end_km": 584.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 588.0,
+          "end_km": 597.0,
+          "length_samples": 9
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 602.0,
+          "end_km": 626.0,
+          "length_samples": 24
+        },
+        {
+          "label": "surface/cut proxy",
+          "start_km": 629.0,
+          "end_km": 634.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 634.0,
+          "end_km": 639.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 644.0,
+          "end_km": 662.0,
+          "length_samples": 18
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 665.0,
+          "end_km": 670.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 677.0,
+          "end_km": 682.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 683.0,
+          "end_km": 693.0,
+          "length_samples": 10
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 697.0,
+          "end_km": 713.0,
+          "length_samples": 16
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 716.0,
+          "end_km": 729.0,
+          "length_samples": 13
+        },
+        {
+          "label": "redesign/review",
+          "start_km": 735.0,
+          "end_km": 740.0,
+          "length_samples": 5
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 741.0,
+          "end_km": 759.0,
+          "length_samples": 18
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 762.0,
+          "end_km": 771.0,
+          "length_samples": 9
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 804.0,
+          "end_km": 826.0,
+          "length_samples": 22
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 830.0,
+          "end_km": 841.0,
+          "length_samples": 11
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 848.0,
+          "end_km": 857.0,
+          "length_samples": 9
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 861.0,
+          "end_km": 880.0,
+          "length_samples": 19
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 882.0,
+          "end_km": 888.0,
+          "length_samples": 6
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 897.0,
+          "end_km": 904.0,
+          "length_samples": 7
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 935.0,
+          "end_km": 975.0,
+          "length_samples": 40
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 983.0,
+          "end_km": 1000.0,
+          "length_samples": 17
+        },
+        {
+          "label": "elevated proxy",
+          "start_km": 1002.0,
+          "end_km": 1016.0,
+          "length_samples": 14
+        }
+      ],
+      "all_scenario_counts": {
+        "conservative": {
+          "unresolved": 16,
+          "surface/cut proxy": 159,
+          "elevated proxy": 600,
+          "covered-ground proxy": 39,
+          "redesign/review": 208
+        },
+        "base": {
+          "unresolved": 16,
+          "surface/cut proxy": 186,
+          "elevated proxy": 658,
+          "covered-ground proxy": 67,
+          "redesign/review": 95
+        },
+        "permissive": {
+          "unresolved": 16,
+          "surface/cut proxy": 222,
+          "elevated proxy": 685,
+          "covered-ground proxy": 89,
+          "redesign/review": 10
+        }
+      }
+    }
+  }
+}

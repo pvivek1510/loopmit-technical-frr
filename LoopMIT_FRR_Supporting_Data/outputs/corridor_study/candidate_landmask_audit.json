@@ -1,0 +1,54 @@
+{
+  "western_s0": {
+    "outside_land_mask_samples": 12,
+    "sample_count": 2500,
+    "spans": [
+      {
+        "from_km": 7.51,
+        "to_km": 11.37,
+        "sampled_length_km": 3.86,
+        "mid_lon": 72.95339,
+        "mid_lat": 19.0358
+      }
+    ]
+  },
+  "western_s200": {
+    "outside_land_mask_samples": 8,
+    "sample_count": 2500,
+    "spans": [
+      {
+        "from_km": 8.22,
+        "to_km": 11.32,
+        "sampled_length_km": 3.11,
+        "mid_lon": 72.95773,
+        "mid_lat": 19.04402
+      }
+    ]
+  },
+  "inland_s0": {
+    "outside_land_mask_samples": 10,
+    "sample_count": 2500,
+    "spans": [
+      {
+        "from_km": 7.55,
+        "to_km": 11.23,
+        "sampled_length_km": 3.68,
+        "mid_lon": 72.95398,
+        "mid_lat": 19.04199
+      }
+    ]
+  },
+  "inland_s200": {
+    "outside_land_mask_samples": 17,
+    "sample_count": 2500,
+    "spans": [
+      {
+        "from_km": 7.54,
+        "to_km": 13.18,
+        "sampled_length_km": 5.64,
+        "mid_lon": 72.94707,
+        "mid_lat": 18.99991
+      }
+    ]
+  }
+}

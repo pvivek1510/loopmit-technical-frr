@@ -1,0 +1,26 @@
+{
+  "western_s0": {
+    "source_tile": "Copernicus GLO-90 N18_00_E073_00",
+    "section_km": [
+      45,
+      75
+    ],
+    "sample_spacing_km": 0.1,
+    "minimum_dsm_m": 45.1,
+    "maximum_dsm_m": 832.4,
+    "sampled_relief_m": 787.3,
+    "finite_sample_fraction": 1.0
+  },
+  "inland_s0": {
+    "source_tile": "Copernicus GLO-90 N18_00_E073_00",
+    "section_km": [
+      45,
+      75
+    ],
+    "sample_spacing_km": 0.1,
+    "minimum_dsm_m": 56.9,
+    "maximum_dsm_m": 892.4,
+    "sampled_relief_m": 835.5,
+    "finite_sample_fraction": 1.0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "source_tile": "work/data/dem/N18_00_E073_00.tif",
+  "rows": [
+    {
+      "section": "western_ghat",
+      "native_tile": "Copernicus GLO-90 N18_00_E073_00",
+      "sampling_interval_km": 0.1,
+      "sample_count": 301,
+      "assigned_mode_envelope_violations": 114,
+      "either_mode_envelope_violations": 55,
+      "largest_ordinary_excess_m": 272.8,
+      "largest_covered_excess_m": 179.5,
+      "maximum_piecewise_linear_grade_percent": 10.0,
+      "note": "Native DSM checked against interpolation of 1km optimized centreline; not a reoptimization. Pointwise modes assigned from nearest 1km node. Portals and vertical curvature unresolved."
+    },
+    {
+      "section": "inland_ghat",
+      "native_tile": "Copernicus GLO-90 N18_00_E073_00",
+      "sampling_interval_km": 0.1,
+      "sample_count": 301,
+      "assigned_mode_envelope_violations": 130,
+      "either_mode_envelope_violations": 74,
+      "largest_ordinary_excess_m": 333.3,
+      "largest_covered_excess_m": 177.9,
+      "maximum_piecewise_linear_grade_percent": 9.98,
+      "note": "Native DSM checked against interpolation of 1km optimized centreline; not a reoptimization. Pointwise modes assigned from nearest 1km node. Portals and vertical curvature unresolved."
+    }
+  ]
+}

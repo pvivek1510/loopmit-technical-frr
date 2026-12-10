@@ -1,0 +1,27 @@
+{
+  "file": "Bharatmaps_Parivesh_Eco_Sensitive_Zones.geojsonl",
+  "sha256": "1e5f79f805333c2d223c36df61afaf36f1d2b1e59069390f4f2f2f104f892972",
+  "feature_count": 249,
+  "matheran_name_matches": [],
+  "nearby_bbox_candidates": [
+    {
+      "name": "Sanjay Gandhi National Park",
+      "bbox": [
+        72.8541453,
+        19.1268691,
+        72.9763022,
+        19.3522041
+      ]
+    },
+    {
+      "name": "Bhimashankar WLS",
+      "bbox": [
+        73.4487899,
+        18.9817205,
+        73.7225914,
+        19.2750522
+      ]
+    }
+  ],
+  "interpretation": "A missing Matheran feature shows this secondary extract is incomplete for the study; absence is not proof of no protected area or legal clearance."
+}

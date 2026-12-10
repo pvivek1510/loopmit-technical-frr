@@ -1,0 +1,768 @@
+[
+  {
+    "id": 17327417,
+    "name": "Escorts Yelahanka Road",
+    "lon": 77.5859726,
+    "lat": 13.1023262,
+    "tags": {
+      "alt_name": "Escorts Yalahanka Road",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "loc_name": "Escorts",
+      "name": "Escorts Yelahanka Road",
+      "name:en": "Escorts Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 308231131,
+    "name": "Yelahanka",
+    "lon": 77.5979706,
+    "lat": 13.1000357,
+    "tags": {
+      "alt_name": "Yelahanka Old Town",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "loc_name": "YELAHANKA",
+      "name": "Yelahanka",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 338274462,
+    "name": "Yelahanka Junction",
+    "lon": 77.5918938,
+    "lat": 13.1050067,
+    "tags": {
+      "internet_access": "no",
+      "name": "Yelahanka Junction",
+      "name:hi": "\u092f\u0932\u0939\u0902\u0915\u093e \u091c\u0902\u0915\u094d\u0936\u0928",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0c9c\u0c82\u0c95\u0ccd\u0cb7\u0ca8\u0ccd",
+      "name:ml": "\u0d2f\u0d46\u0d32\u0d39\u0d19\u0d4d\u0d15 \u0d1c\u0d02\u0d17\u0d4d\u0d37\u0d7b",
+      "network": "IR",
+      "operator": "SWR",
+      "public_transport": "station",
+      "railway": "station",
+      "ref": "YNK",
+      "train": "yes",
+      "wheelchair": "limited",
+      "wikidata": "Q60569660"
+    }
+  },
+  {
+    "id": 430143744,
+    "name": "Yelahanka",
+    "lon": 77.5963454,
+    "lat": 13.1006982,
+    "tags": {
+      "name": "Yelahanka",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95",
+      "name:kn:iso15919": "Yalaha\u1e45ka",
+      "name:ml": "\u0d2f\u0d46\u0d32\u0d39\u0d19\u0d4d\u0d15",
+      "name:ta": "\u0b8f\u0bb2\u0bb9\u0b99\u0bcd\u0b95\u0bbe",
+      "place": "suburb",
+      "postal_code": "560064",
+      "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+      "wikidata": "Q720231",
+      "wikimedia_commons": "Category:Yelahanka",
+      "wikipedia": "en:Yelahanka"
+    }
+  },
+  {
+    "id": 959499372,
+    "name": "Yelahanka New Town",
+    "lon": 77.5811889,
+    "lat": 13.0978039,
+    "tags": {
+      "is_in": "Bangalore",
+      "name": "Yelahanka New Town",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0cb9\u0cca\u0cb8 \u0caa\u0c9f\u0ccd\u0c9f\u0ca3",
+      "place": "quarter"
+    }
+  },
+  {
+    "id": 959510013,
+    "name": "Escorts Yelahanka Road",
+    "lon": 77.5861962,
+    "lat": 13.1024542,
+    "tags": {
+      "alt_name": "Escorts Yalahanka Road",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "loc_name": "Escorts",
+      "name": "Escorts Yelahanka Road",
+      "name:en": "Escorts Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 1640262758,
+    "name": "Bandra Kurla Complex",
+    "lon": 72.8657245,
+    "lat": 19.067115,
+    "tags": {
+      "alt_name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0938\u0902\u0915\u0941\u0932",
+      "name": "Bandra Kurla Complex",
+      "name:en": "Bandra Kurla Complex",
+      "name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938",
+      "place": "suburb",
+      "postal_code": "400098",
+      "short_name": "BKC",
+      "short_name:en": "BKC",
+      "short_name:hi": "\u092c\u0940\u0915\u0947\u0938\u0940",
+      "short_name:mr": "\u092c\u0940\u0915\u0947\u0938\u0940",
+      "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+    }
+  },
+  {
+    "id": 2447924331,
+    "name": "Atturu Layout Yelahanka Road",
+    "lon": 77.5677646,
+    "lat": 13.0977865,
+    "tags": {
+      "bench": "yes",
+      "bus": "yes",
+      "covered": "yes",
+      "highway": "bus_stop",
+      "loc_name": "ATTUR LAYOUT",
+      "name": "Atturu Layout Yelahanka Road",
+      "name:en": "Atturu Layout Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 2447924351,
+    "name": "Atturu Layout Yelahanka Road",
+    "lon": 77.5677182,
+    "lat": 13.0979322,
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "loc_name": "ATTUR LAYOUT",
+      "name": "Atturu Layout Yelahanka Road",
+      "public_transport": "stop_position",
+      "shelter": "no"
+    }
+  },
+  {
+    "id": 2451333055,
+    "name": "Yelahanka Police Station",
+    "lon": 77.5942646,
+    "lat": 13.0945671,
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Yelahanka Police Station",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0c86\u0cb0\u0c95\u0ccd\u0cb7\u0c95 \u0ca0\u0cbe\u0ca3\u0cc6",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 2451333056,
+    "name": "Yelahanka Police Station",
+    "lon": 77.5944354,
+    "lat": 13.0947687,
+    "tags": {
+      "alt_name": "Yelahanka Santhe Circle",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Yelahanka Police Station",
+      "name:en": "Yelahanka Police Station",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0c86\u0cb0\u0c95\u0ccd\u0cb7\u0c95 \u0ca0\u0cbe\u0ca3\u0cc6",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 2454264055,
+    "name": "Yelahanka Old Town",
+    "lon": 77.5947821,
+    "lat": 13.1010198,
+    "tags": {
+      "bus": "yes",
+      "fixme": "Parent relations need to be changed to include corresponding platform node in KBS",
+      "highway": "bus_stop",
+      "name": "Yelahanka Old Town",
+      "name:en": "Yelahanka Old Town",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0cac\u0cb8\u0ccd \u0ca8\u0cbf\u0cb2\u0ccd\u0ca6\u0cbe\u0ca3",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 2464040380,
+    "name": "Raitarasante Yelahanka",
+    "lon": 77.5990696,
+    "lat": 13.0977704,
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "loc_name": "YELAHANKA",
+      "name": "Raitarasante Yelahanka",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0cb0\u0cc8\u0ca4\u0cb0 \u0cb8\u0c82\u0ca4\u0cc6",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 2470768042,
+    "name": "5th Phase Yelahanka New Town",
+    "lon": 77.5725198,
+    "lat": 13.1057411,
+    "tags": {
+      "alt_name": "Yelahanka Satelite Town 4th Phase",
+      "bench": "yes",
+      "bus": "yes",
+      "covered": "yes",
+      "highway": "bus_stop",
+      "name": "5th Phase Yelahanka New Town",
+      "name:en": "5th Phase Yelahanka New Town",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform",
+      "shelter": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "id": 2470768309,
+    "name": "Yelahanka Bakery",
+    "lon": 77.5769869,
+    "lat": 13.1036863,
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "loc_name": "Yelahanka Satelite Town 4th Phase",
+      "name": "Yelahanka Bakery",
+      "name:en": "Yelahanka Bakery",
+      "name:kn": "\u0cb8\u0cb0\u0ccd\u0c95\u0cbe\u0cb0\u0cbf \u0cb6\u0cbe\u0cb2\u0cc6",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 2966429910,
+    "name": "BKC Telephone Exchange",
+    "lon": 72.8714701,
+    "lat": 19.070705,
+    "tags": {
+      "bench": "yes",
+      "bin": "no",
+      "bus": "yes",
+      "departures_board": "no",
+      "highway": "bus_stop",
+      "lit": "yes",
+      "name": "BKC Telephone Exchange",
+      "name:en": "BKC Telephone Exchange",
+      "name:mr": "\u092c\u0940\u0915\u0947\u0938\u0940 \u0926\u0941\u0930\u0927\u094d\u0935\u0928\u0940 \u0915\u0947\u0902\u0926\u094d\u0930",
+      "public_transport": "platform",
+      "ref": "18039",
+      "route_ref": "126,",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 2966429911,
+    "name": "BKC Telephone Exchange",
+    "lon": 72.8715467,
+    "lat": 19.0711079,
+    "tags": {
+      "bench": "yes",
+      "bin": "yes",
+      "bus": "yes",
+      "departures_board": "no",
+      "highway": "bus_stop",
+      "lit": "yes",
+      "name": "BKC Telephone Exchange",
+      "name:en": "BKC Telephone Exchange",
+      "name:mr": "\u092c\u0940\u0915\u0947\u0938\u0940 \u0926\u0941\u0930\u0927\u094d\u0935\u0928\u0940 \u0915\u0947\u0902\u0926\u094d\u0930",
+      "public_transport": "platform",
+      "ref": "18038",
+      "route_ref": "126,",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 4271113412,
+    "name": "ONE BKC Bus stop",
+    "lon": 72.8644094,
+    "lat": 19.0601769,
+    "tags": {
+      "bus": "yes",
+      "name": "ONE BKC Bus stop",
+      "network": "3",
+      "operator": "BEST",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 4601356662,
+    "name": "Yelahanka New Town",
+    "lon": 77.5790095,
+    "lat": 13.0956488,
+    "tags": {
+      "bus": "yes",
+      "name": "Yelahanka New Town",
+      "name:en": "Yelahanka New Town",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0cb9\u0cca\u0cb8 \u0caa\u0c9f\u0ccd\u0c9f\u0ca3",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 5221297179,
+    "name": "Bandra Kurla Complex",
+    "lon": 72.8546797,
+    "lat": 19.0606629,
+    "tags": {
+      "name": "Bandra Kurla Complex",
+      "name:en": "Bandra Kurla Complex",
+      "name:hi": "\u092c\u093e\u0902\u0926\u094d\u0930\u093e \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938",
+      "name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938",
+      "network": "Mumbai Metro",
+      "official_name": "kotak - Bandra Kurla Complex",
+      "operator": "Mumbai Metro Rail Corporation Ltd",
+      "public_transport": "station",
+      "railway": "station",
+      "short_name": "BKC",
+      "short_name:en": "BKC",
+      "short_name:hi": "\u092c\u0940\u0915\u0947\u0938\u0940",
+      "short_name:mr": "\u092c\u0940\u0915\u0947\u0938\u0940",
+      "start_date": "2024-10-05",
+      "station": "subway",
+      "subway": "yes",
+      "wikidata": "Q130461527"
+    }
+  },
+  {
+    "id": 5506320532,
+    "name": "Bandra Kurla Complex Police Station",
+    "lon": 72.8614764,
+    "lat": 19.0649672,
+    "tags": {
+      "bench": "yes",
+      "bin": "no",
+      "bus": "yes",
+      "departures_board": "no",
+      "highway": "bus_stop",
+      "lit": "yes",
+      "name": "Bandra Kurla Complex Police Station",
+      "name:en": "Bandra Kurla Complex Police Station",
+      "name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938 \u092a\u094b\u0932\u0940\u0938 \u0920\u093e\u0923\u0947",
+      "official_name": "Bandra Kurla Complex Police Station",
+      "official_name:en": "Bandra Kurla Complex Police Station",
+      "official_name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938 \u092a\u094b\u0932\u0940\u0938 \u0920\u093e\u0923\u0947",
+      "public_transport": "platform",
+      "ref": "18077",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 5506321250,
+    "name": "BKC Police Station",
+    "lon": 72.8613602,
+    "lat": 19.064546,
+    "tags": {
+      "bench": "yes",
+      "bin": "yes",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "lit": "yes",
+      "name": "BKC Police Station",
+      "name:en": "BKC Police Station",
+      "name:mr": "\u092c\u0940\u0915\u0947\u0938\u0940 \u092a\u094b\u0932\u0940\u0938 \u0920\u093e\u0923\u0947",
+      "official_name": "Bandra Kurla Complex Police Station",
+      "official_name:en": "Bandra Kurla Complex Police Station",
+      "official_name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938 \u092a\u094b\u0932\u0940\u0938 \u0920\u093e\u0923\u0947",
+      "public_transport": "platform",
+      "ref": "18076",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 6966002859,
+    "name": "One BKC Bus Stop",
+    "lon": 72.8643018,
+    "lat": 19.0601942,
+    "tags": {
+      "bus": "yes",
+      "name": "One BKC Bus Stop",
+      "network": "3",
+      "operator": "BEST",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 7106084406,
+    "name": "Yelahanka Santhe Circle",
+    "lon": 77.5971235,
+    "lat": 13.0991767,
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Yelahanka Santhe Circle",
+      "name:en": "Yelahanka Santhe Circle",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 7220757409,
+    "name": "Atturu Layout Yelahanka Road",
+    "lon": 77.5681275,
+    "lat": 13.0978189,
+    "tags": {
+      "bench": "yes",
+      "bus": "yes",
+      "covered": "yes",
+      "highway": "bus_stop",
+      "loc_name": "ATTUR LAYOUT",
+      "name": "Atturu Layout Yelahanka Road",
+      "name:en": "Atturu Layout Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 7220757410,
+    "name": "Atturu Layout Yelahanka Road",
+    "lon": 77.5679438,
+    "lat": 13.0978025,
+    "tags": {
+      "bench": "yes",
+      "bus": "yes",
+      "covered": "yes",
+      "highway": "bus_stop",
+      "loc_name": "ATTUR LAYOUT",
+      "name": "Atturu Layout Yelahanka Road",
+      "name:en": "Atturu Layout Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 7220757411,
+    "name": "Atturu Layout Yelahanka Road",
+    "lon": 77.5679409,
+    "lat": 13.097818,
+    "tags": {
+      "bus": "yes",
+      "name": "Atturu Layout Yelahanka Road",
+      "name:en": "Atturu Layout Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 11513976834,
+    "name": "Yelahanka Santhe Circle",
+    "lon": 77.5976114,
+    "lat": 13.0997554,
+    "tags": {
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Yelahanka Santhe Circle",
+      "name:en": "Yelahanka Santhe Circle",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 11513976835,
+    "name": "Yelahanka Santhe Circle",
+    "lon": 77.5966268,
+    "lat": 13.0978934,
+    "tags": {
+      "bench": "yes",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Yelahanka Santhe Circle",
+      "name:en": "Yelahanka Santhe Circle",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform",
+      "shelter": "yes"
+    }
+  },
+  {
+    "id": 11598159731,
+    "name": "Escorts Yelahanka Road",
+    "lon": 77.5861424,
+    "lat": 13.1023925,
+    "tags": {
+      "alt_name": "Escorts Yalahanka Road",
+      "bus": "yes",
+      "loc_name": "Escorts",
+      "name": "Escorts Yelahanka Road",
+      "name:en": "Escorts Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 11598159732,
+    "name": "Escorts Yelahanka Road",
+    "lon": 77.5859937,
+    "lat": 13.1023503,
+    "tags": {
+      "alt_name": "Escorts Yalahanka Road",
+      "bus": "yes",
+      "loc_name": "Escorts",
+      "name": "Escorts Yelahanka Road",
+      "name:en": "Escorts Yelahanka Road",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 11598166602,
+    "name": "Adithi School Yelahanka",
+    "lon": 77.5829664,
+    "lat": 13.1025212,
+    "tags": {
+      "alt_name": "MAIS School Bus Stop",
+      "bus": "yes",
+      "loc_name": "Mallya Adithi School",
+      "name": "Adithi School Yelahanka",
+      "name:en": "Adithi School Yelahanka",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 11598166603,
+    "name": "Adithi School Yelahanka",
+    "lon": 77.5829481,
+    "lat": 13.1025258,
+    "tags": {
+      "alt_name": "MAIS School Bus Stop",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "loc_name": "Mallya Adithi School",
+      "name": "Adithi School Yelahanka",
+      "name:en": "Adithi School Yelahanka",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 11869483360,
+    "name": "Yelahanka Police Station",
+    "lon": 77.5944034,
+    "lat": 13.094771,
+    "tags": {
+      "bus": "yes",
+      "name": "Yelahanka Police Station",
+      "name:en": "Yelahanka Police Station",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 11869483366,
+    "name": "Yelahanka Bakery",
+    "lon": 77.5769356,
+    "lat": 13.1036908,
+    "tags": {
+      "bus": "yes",
+      "name": "Yelahanka Bakery",
+      "name:en": "Yelahanka Bakery",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 11869483367,
+    "name": "Srishti School Yelahanka",
+    "lon": 77.575818,
+    "lat": 13.1070864,
+    "tags": {
+      "bus": "yes",
+      "name": "Srishti School Yelahanka",
+      "name:en": "Srishti School Yelahanka",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 11869483368,
+    "name": "Srishti School Yelahanka",
+    "lon": 77.5757961,
+    "lat": 13.1070323,
+    "tags": {
+      "bench": "no",
+      "bin": "no",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Srishti School Yelahanka",
+      "name:en": "Srishti School Yelahanka",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform",
+      "shelter": "no"
+    }
+  },
+  {
+    "id": 11869503569,
+    "name": "5th Phase Yelahanka New Town",
+    "lon": 77.57246,
+    "lat": 13.1057125,
+    "tags": {
+      "bus": "yes",
+      "name": "5th Phase Yelahanka New Town",
+      "name:en": "5th Phase Yelahanka New Town",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 12074903221,
+    "name": "Bandra Kurla Complex (BKC)",
+    "lon": 72.8543132,
+    "lat": 19.0610779,
+    "tags": {
+      "name": "Bandra Kurla Complex (BKC)",
+      "name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938 (\u092c\u0940\u0915\u0947\u0938\u0940)",
+      "network": "Mumbai Metro",
+      "operator": "Mumbai Metro Rail Corporation Ltd",
+      "public_transport": "stop_position",
+      "railway": "stop",
+      "subway": "yes"
+    }
+  },
+  {
+    "id": 12074903222,
+    "name": "Bandra Kurla Complex (BKC)",
+    "lon": 72.8549629,
+    "lat": 19.0602338,
+    "tags": {
+      "name": "Bandra Kurla Complex (BKC)",
+      "name:mr": "\u0935\u093e\u0902\u0926\u094d\u0930\u0947 \u0915\u0941\u0930\u094d\u0932\u093e \u0915\u0949\u092e\u094d\u092a\u094d\u0932\u0947\u0915\u094d\u0938 (\u092c\u0940\u0915\u0947\u0938\u0940)",
+      "network": "Mumbai Metro",
+      "operator": "Mumbai Metro Rail Corporation Ltd",
+      "public_transport": "stop_position",
+      "railway": "stop",
+      "subway": "yes"
+    }
+  },
+  {
+    "id": 12225535079,
+    "name": "Kempegowda-Yelahanka",
+    "lon": 77.5987364,
+    "lat": 13.0987564,
+    "tags": {
+      "alt_name": "Raitarasanthe Yelahanka",
+      "bus": "yes",
+      "highway": "bus_stop",
+      "name": "Kempegowda-Yelahanka",
+      "name:en": "Raitarasanthe Yelahanka",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "platform"
+    }
+  },
+  {
+    "id": 13017482821,
+    "name": "Kempegowda-Yelahanka",
+    "lon": 77.5988844,
+    "lat": 13.098734,
+    "tags": {
+      "alt_name": "Raitarasanthe Yelahanka",
+      "bus": "yes",
+      "name": "Kempegowda-Yelahanka",
+      "name:en": "Raitarasanthe Yelahanka",
+      "network": "BMTC",
+      "network:wikidata": "Q3345039",
+      "network:wikipedia": "en:Bengaluru Metropolitan Transport Corporation",
+      "operator": "BMTC",
+      "public_transport": "stop_position"
+    }
+  },
+  {
+    "id": 13328330065,
+    "name": "Yelahanka Junction",
+    "lon": 77.5921436,
+    "lat": 13.1040322,
+    "tags": {
+      "name": "Yelahanka Junction",
+      "name:kn": "\u0caf\u0cb2\u0cb9\u0c82\u0c95 \u0c9c\u0c82\u0c95\u0ccd\u0cb7\u0ca8\u0ccd",
+      "public_transport": "stop_position",
+      "railway": "stop",
+      "train": "yes"
+    }
+  }
+]

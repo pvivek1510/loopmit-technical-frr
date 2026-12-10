@@ -1,0 +1,5 @@
+class,relief_5km_m,area_share_percent,cells
+Plains/low relief,<50,57.76,1616021
+Rolling,50–<150,19.23,528086
+Hilly,150–<300,8.09,223148
+Rugged,≥300,14.92,431376

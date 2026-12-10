@@ -1,0 +1,10 @@
+longitude_band,proxy_label,ways,km
+central,bridge_tagged,9077,648.19
+central,surface_proxy,16230,51714.824
+central,tunnel,126,37.982
+east,bridge_tagged,5650,482.565
+east,surface_proxy,11338,29957.647
+east,tunnel,211,112.884
+west,bridge_tagged,4623,392.788
+west,surface_proxy,8321,27148.098
+west,tunnel,374,295.554

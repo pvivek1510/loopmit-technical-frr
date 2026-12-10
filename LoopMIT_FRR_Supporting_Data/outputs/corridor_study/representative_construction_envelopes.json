@@ -1,0 +1,190 @@
+{
+  "assumptions": {
+    "outer_tube_envelope_radius_m": 2.0,
+    "surface_bottom_margin_m": 1.0,
+    "elevated_min_underside_clearance_m": 5.0,
+    "tunnel_min_roof_cover_m": 10.0
+  },
+  "sections": [
+    {
+      "section": "western_ghat",
+      "curve": "western_s0",
+      "from_km": 45,
+      "to_km": 75,
+      "centre_lon": 73.38514,
+      "centre_lat": 18.89057,
+      "ground_min_m": 57.4,
+      "ground_max_m": 793.9,
+      "ground_relief_m": 736.5,
+      "baseline_profile": "Gaussian sigma=5km, +10m offset at terminal anchors",
+      "surface_conditional": {
+        "assumed_outer_radius_m": 2.0,
+        "assumed_bottom_margin_m": 1.0,
+        "samples_requiring_cut": 12,
+        "cut_depth_p95_m": 161.4,
+        "cut_depth_max_m": 201.4,
+        "samples_bottom_over_1m_above_ground": 19,
+        "support_height_p95_m": 122.9
+      },
+      "elevated_conditional": {
+        "assumed_min_underside_clearance_m": 5.0,
+        "whole_section_tube_lift_m": 205.4,
+        "support_height_p50_m": 222.5,
+        "support_height_p95_m": 328.3,
+        "support_height_max_m": 369.9
+      },
+      "tunnel_conditional": {
+        "assumed_min_roof_cover_m": 10.0,
+        "whole_section_tube_lowering_m": 178.5,
+        "roof_cover_p50_m": 157.4,
+        "roof_cover_p95_m": 334.9,
+        "roof_cover_max_m": 374.9
+      },
+      "assumption_sensitivity": {
+        "elevated_lift_range_m": [
+          203.2,
+          210.9
+        ],
+        "tunnel_lowering_range_m": [
+          173.3,
+          189.0
+        ]
+      }
+    },
+    {
+      "section": "western_low_relief",
+      "curve": "western_s0",
+      "from_km": 515,
+      "to_km": 545,
+      "centre_lon": 75.20962,
+      "centre_lat": 15.29773,
+      "ground_min_m": 609.5,
+      "ground_max_m": 645.4,
+      "ground_relief_m": 35.9,
+      "baseline_profile": "Gaussian sigma=5km, +10m offset at terminal anchors",
+      "surface_conditional": {
+        "assumed_outer_radius_m": 2.0,
+        "assumed_bottom_margin_m": 1.0,
+        "samples_requiring_cut": 6,
+        "cut_depth_p95_m": 4.9,
+        "cut_depth_max_m": 9.5,
+        "samples_bottom_over_1m_above_ground": 25,
+        "support_height_p95_m": 20.1
+      },
+      "elevated_conditional": {
+        "assumed_min_underside_clearance_m": 5.0,
+        "whole_section_tube_lift_m": 13.5,
+        "support_height_p50_m": 21.8,
+        "support_height_p95_m": 33.6,
+        "support_height_max_m": 35.6
+      },
+      "tunnel_conditional": {
+        "assumed_min_roof_cover_m": 10.0,
+        "whole_section_tube_lowering_m": 36.1,
+        "roof_cover_p50_m": 23.8,
+        "roof_cover_p95_m": 36.1,
+        "roof_cover_max_m": 40.6
+      },
+      "assumption_sensitivity": {
+        "elevated_lift_range_m": [
+          11.3,
+          19.0
+        ],
+        "tunnel_lowering_range_m": [
+          30.9,
+          46.6
+        ]
+      }
+    },
+    {
+      "section": "inland_ghat",
+      "curve": "inland_s0",
+      "from_km": 45,
+      "to_km": 75,
+      "centre_lon": 73.36498,
+      "centre_lat": 18.85095,
+      "ground_min_m": 72.6,
+      "ground_max_m": 824.6,
+      "ground_relief_m": 752.0,
+      "baseline_profile": "Gaussian sigma=5km, +10m offset at terminal anchors",
+      "surface_conditional": {
+        "assumed_outer_radius_m": 2.0,
+        "assumed_bottom_margin_m": 1.0,
+        "samples_requiring_cut": 12,
+        "cut_depth_p95_m": 178.3,
+        "cut_depth_max_m": 200.8,
+        "samples_bottom_over_1m_above_ground": 19,
+        "support_height_p95_m": 138.3
+      },
+      "elevated_conditional": {
+        "assumed_min_underside_clearance_m": 5.0,
+        "whole_section_tube_lift_m": 204.8,
+        "support_height_p50_m": 238.8,
+        "support_height_p95_m": 343.1,
+        "support_height_max_m": 416.2
+      },
+      "tunnel_conditional": {
+        "assumed_min_roof_cover_m": 10.0,
+        "whole_section_tube_lowering_m": 225.4,
+        "roof_cover_p50_m": 187.4,
+        "roof_cover_p95_m": 398.7,
+        "roof_cover_max_m": 421.2
+      },
+      "assumption_sensitivity": {
+        "elevated_lift_range_m": [
+          202.6,
+          210.3
+        ],
+        "tunnel_lowering_range_m": [
+          220.2,
+          235.9
+        ]
+      }
+    },
+    {
+      "section": "inland_low_relief",
+      "curve": "inland_s0",
+      "from_km": 315,
+      "to_km": 345,
+      "centre_lon": 75.67654,
+      "centre_lat": 17.9496,
+      "ground_min_m": 457.9,
+      "ground_max_m": 491.9,
+      "ground_relief_m": 34.0,
+      "baseline_profile": "Gaussian sigma=5km, +10m offset at terminal anchors",
+      "surface_conditional": {
+        "assumed_outer_radius_m": 2.0,
+        "assumed_bottom_margin_m": 1.0,
+        "samples_requiring_cut": 8,
+        "cut_depth_p95_m": 6.0,
+        "cut_depth_max_m": 7.4,
+        "samples_bottom_over_1m_above_ground": 23,
+        "support_height_p95_m": 19.6
+      },
+      "elevated_conditional": {
+        "assumed_min_underside_clearance_m": 5.0,
+        "whole_section_tube_lift_m": 11.4,
+        "support_height_p50_m": 23.8,
+        "support_height_p95_m": 31.0,
+        "support_height_max_m": 34.3
+      },
+      "tunnel_conditional": {
+        "assumed_min_roof_cover_m": 10.0,
+        "whole_section_tube_lowering_m": 36.9,
+        "roof_cover_p50_m": 20.5,
+        "roof_cover_p95_m": 37.9,
+        "roof_cover_max_m": 39.3
+      },
+      "assumption_sensitivity": {
+        "elevated_lift_range_m": [
+          9.2,
+          16.9
+        ],
+        "tunnel_lowering_range_m": [
+          31.7,
+          47.4
+        ]
+      }
+    }
+  ]
+}

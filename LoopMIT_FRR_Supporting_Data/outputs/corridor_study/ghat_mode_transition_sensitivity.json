@@ -1,0 +1,230 @@
+{
+  "case": "Inland -6km lateral shift; native GLO-90 at 100m; 300m maximum roof cover for penalty sweep; ordinary endpoints; y>=0; objective is covered-node spacing sum plus switch_penalty_km_equivalent times mode changes. Forced-gap cases vary maximum cover.",
+  "rows": [
+    {
+      "switch_penalty_km_equivalent": 0,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "independent_check": true,
+      "covered_nodes": 89,
+      "mode_changes": 12,
+      "covered_groups_km": [
+        [
+          4.3,
+          5.6
+        ],
+        [
+          8.3,
+          8.5
+        ],
+        [
+          9.0,
+          9.3
+        ],
+        [
+          12.5,
+          13.2
+        ],
+        [
+          18.2,
+          19.4
+        ],
+        [
+          19.8,
+          24.4
+        ]
+      ],
+      "maximum_actual_cover_m": 291.7,
+      "shortest_exposed_gap_km": 0.3
+    },
+    {
+      "switch_penalty_km_equivalent": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "independent_check": true,
+      "covered_nodes": 94,
+      "mode_changes": 10,
+      "covered_groups_km": [
+        [
+          4.3,
+          5.6
+        ],
+        [
+          8.3,
+          9.4
+        ],
+        [
+          12.5,
+          13.2
+        ],
+        [
+          18.2,
+          19.4
+        ],
+        [
+          19.8,
+          24.4
+        ]
+      ],
+      "maximum_actual_cover_m": 291.7,
+      "shortest_exposed_gap_km": 0.3
+    },
+    {
+      "switch_penalty_km_equivalent": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "independent_check": true,
+      "covered_nodes": 153,
+      "mode_changes": 6,
+      "covered_groups_km": [
+        [
+          4.2,
+          13.4
+        ],
+        [
+          18.2,
+          19.4
+        ],
+        [
+          19.8,
+          24.4
+        ]
+      ],
+      "maximum_actual_cover_m": 290.8,
+      "shortest_exposed_gap_km": 0.3
+    },
+    {
+      "switch_penalty_km_equivalent": 5,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "independent_check": true,
+      "covered_nodes": 153,
+      "mode_changes": 6,
+      "covered_groups_km": [
+        [
+          4.2,
+          13.4
+        ],
+        [
+          18.2,
+          19.4
+        ],
+        [
+          19.8,
+          24.4
+        ]
+      ],
+      "maximum_actual_cover_m": 292.6,
+      "shortest_exposed_gap_km": 0.3
+    },
+    {
+      "switch_penalty_km_equivalent": 10,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "independent_check": true,
+      "covered_nodes": 153,
+      "mode_changes": 6,
+      "covered_groups_km": [
+        [
+          4.2,
+          13.4
+        ],
+        [
+          18.2,
+          19.4
+        ],
+        [
+          19.8,
+          24.4
+        ]
+      ],
+      "maximum_actual_cover_m": 292.3,
+      "shortest_exposed_gap_km": 0.3
+    },
+    {
+      "switch_penalty_km_equivalent": 20,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "independent_check": true,
+      "covered_nodes": 153,
+      "mode_changes": 6,
+      "covered_groups_km": [
+        [
+          4.2,
+          13.4
+        ],
+        [
+          18.2,
+          19.4
+        ],
+        [
+          19.8,
+          24.4
+        ]
+      ],
+      "maximum_actual_cover_m": 291.8,
+      "shortest_exposed_gap_km": 0.3
+    }
+  ],
+  "forced_gap_tests": [
+    {
+      "maximum_roof_cover_m": 300,
+      "short_gap_forced_covered": true,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "covered_nodes": null,
+      "mode_changes": null,
+      "independent_check": null
+    },
+    {
+      "maximum_roof_cover_m": 320,
+      "short_gap_forced_covered": true,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "covered_nodes": null,
+      "mode_changes": null,
+      "independent_check": null
+    },
+    {
+      "maximum_roof_cover_m": 330,
+      "short_gap_forced_covered": true,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "covered_nodes": null,
+      "mode_changes": null,
+      "independent_check": null
+    },
+    {
+      "maximum_roof_cover_m": 340,
+      "short_gap_forced_covered": true,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "covered_nodes": 207,
+      "mode_changes": 2,
+      "independent_check": true,
+      "groups_km": [
+        [
+          4.2,
+          24.8
+        ]
+      ],
+      "maximum_actual_cover_m": 340.0
+    },
+    {
+      "maximum_roof_cover_m": 350,
+      "short_gap_forced_covered": true,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "covered_nodes": 207,
+      "mode_changes": 2,
+      "independent_check": true,
+      "groups_km": [
+        [
+          4.2,
+          24.8
+        ]
+      ],
+      "maximum_actual_cover_m": 348.7
+    }
+  ]
+}

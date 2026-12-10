@@ -1,0 +1,38 @@
+ways 55950
+holdout         features    model  balanced_accuracy         class  precision   recall       f1  support
+   west terrain_geometry logistic           0.684890 bridge_tagged   0.696218 0.601341 0.645311   4623.0
+   west terrain_geometry logistic           0.684890 surface_proxy   0.816259 0.742098 0.777414   8321.0
+   west terrain_geometry logistic           0.684890        tunnel   0.151136 0.711230 0.249297    374.0
+   west terrain_geometry   forest           0.616207 bridge_tagged   0.727573 0.857884 0.787373   4623.0
+   west terrain_geometry   forest           0.616207 surface_proxy   0.890456 0.819613 0.853567   8321.0
+   west terrain_geometry   forest           0.616207        tunnel   0.307692 0.171123 0.219931    374.0
+   west  plus_way_length logistic           0.787594 bridge_tagged   0.760273 0.844473 0.800164   4623.0
+   west  plus_way_length logistic           0.787594 surface_proxy   0.960119 0.734888 0.832539   8321.0
+   west  plus_way_length logistic           0.787594        tunnel   0.161521 0.783422 0.267824    374.0
+   west  plus_way_length   forest           0.643701 bridge_tagged   0.800600 0.865888 0.831965   4623.0
+   west  plus_way_length   forest           0.643701 surface_proxy   0.897376 0.875376 0.886239   8321.0
+   west  plus_way_length   forest           0.643701        tunnel   0.353234 0.189840 0.246957    374.0
+central terrain_geometry logistic           0.553244 bridge_tagged   0.710872 0.655503 0.682066   9077.0
+central terrain_geometry logistic           0.553244 surface_proxy   0.821941 0.821688 0.821815  16230.0
+central terrain_geometry logistic           0.553244        tunnel   0.027446 0.182540 0.047718    126.0
+central terrain_geometry   forest           0.605479 bridge_tagged   0.739974 0.878154 0.803164   9077.0
+central terrain_geometry   forest           0.605479 surface_proxy   0.925224 0.827172 0.873455  16230.0
+central terrain_geometry   forest           0.605479        tunnel   0.092715 0.111111 0.101083    126.0
+central  plus_way_length logistic           0.642389 bridge_tagged   0.735789 0.944034 0.827004   9077.0
+central  plus_way_length logistic           0.642389 surface_proxy   0.976687 0.784720 0.870243  16230.0
+central  plus_way_length logistic           0.642389        tunnel   0.033467 0.198413 0.057274    126.0
+central  plus_way_length   forest           0.631771 bridge_tagged   0.796866 0.924424 0.855919   9077.0
+central  plus_way_length   forest           0.631771 surface_proxy   0.951233 0.867714 0.907556  16230.0
+central  plus_way_length   forest           0.631771        tunnel   0.132653 0.103175 0.116071    126.0
+   east terrain_geometry logistic           0.720209 bridge_tagged   0.659805 0.669381 0.664558   5650.0
+   east terrain_geometry logistic           0.720209 surface_proxy   0.863333 0.718733 0.784425  11338.0
+   east terrain_geometry logistic           0.720209        tunnel   0.080375 0.772512 0.145601    211.0
+   east terrain_geometry   forest           0.666880 bridge_tagged   0.690817 0.870796 0.770435   5650.0
+   east terrain_geometry   forest           0.666880 surface_proxy   0.925031 0.793350 0.854145  11338.0
+   east terrain_geometry   forest           0.666880        tunnel   0.201133 0.336493 0.251773    211.0
+   east  plus_way_length logistic           0.801878 bridge_tagged   0.680781 0.882124 0.768484   5650.0
+   east  plus_way_length logistic           0.801878 surface_proxy   0.978247 0.694126 0.812052  11338.0
+   east  plus_way_length logistic           0.801878        tunnel   0.095472 0.829384 0.171233    211.0
+   east  plus_way_length   forest           0.694456 bridge_tagged   0.752653 0.891327 0.816141   5650.0
+   east  plus_way_length   forest           0.694456 surface_proxy   0.936757 0.841330 0.886483  11338.0
+   east  plus_way_length   forest           0.694456        tunnel   0.227692 0.350711 0.276119    211.0

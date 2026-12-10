@@ -1,0 +1,37 @@
+{
+  "source": "MoEF Tourism Master Plan for Matheran ESZ, section 1.9.2: approximate range 18\u00b054\u2032\u201319\u00b010\u2032 N and 73\u00b008\u2032\u201373\u00b019\u2032 E. Bounding-box screening only; not digitized legal boundary.",
+  "bbox_degrees": {
+    "west": 73.13333333333334,
+    "east": 73.31666666666666,
+    "south": 18.9,
+    "north": 19.166666666666668
+  },
+  "rows": [
+    {
+      "spine": "western_s0",
+      "sample_spacing_km_approx": 0.2969999999999686,
+      "bbox_overlap_near_ghat_km": [
+        35.258,
+        51.804
+      ],
+      "bbox_overlap_in_test_section_km": [
+        45.23,
+        51.804
+      ],
+      "legal_ESZ_intersection": "not_determined"
+    },
+    {
+      "spine": "inland_s0",
+      "sample_spacing_km_approx": 0.34499999999999886,
+      "bbox_overlap_near_ghat_km": [
+        35.236,
+        50.348
+      ],
+      "bbox_overlap_in_test_section_km": [
+        45.194,
+        50.348
+      ],
+      "legal_ESZ_intersection": "not_determined"
+    }
+  ]
+}

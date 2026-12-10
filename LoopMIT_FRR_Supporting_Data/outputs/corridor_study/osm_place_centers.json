@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Mumbai",
+    "place": "city",
+    "lon": 72.8692035,
+    "lat": 19.054999,
+    "osm_id": 16173235
+  },
+  {
+    "name": "Pune",
+    "place": "city",
+    "lon": 73.8545071,
+    "lat": 18.5213738,
+    "osm_id": 16174445
+  },
+  {
+    "name": "Dharwad",
+    "place": "city",
+    "lon": 75.0066516,
+    "lat": 15.4540505,
+    "osm_id": 245631974
+  },
+  {
+    "name": "Vijayapura",
+    "place": "city",
+    "lon": 75.7175387,
+    "lat": 16.8269911,
+    "osm_id": 245638671
+  },
+  {
+    "name": "Sangli",
+    "place": "city",
+    "lon": 74.5948885,
+    "lat": 16.8502534,
+    "osm_id": 245638734
+  },
+  {
+    "name": "Solapur",
+    "place": "city",
+    "lon": 75.9008118,
+    "lat": 17.6699734,
+    "osm_id": 245641542
+  },
+  {
+    "name": "Satara",
+    "place": "city",
+    "lon": 74.0041726,
+    "lat": 17.688321,
+    "osm_id": 245641635
+  },
+  {
+    "name": "Bijapur",
+    "place": "town",
+    "lon": 80.815939,
+    "lat": 18.7935679,
+    "osm_id": 245651719
+  },
+  {
+    "name": "Belagavi",
+    "place": "city",
+    "lon": 74.5069343,
+    "lat": 15.8572666,
+    "osm_id": 343333679
+  },
+  {
+    "name": "Vijayapura",
+    "place": "town",
+    "lon": 77.8028933,
+    "lat": 13.2964056,
+    "osm_id": 512220302
+  },
+  {
+    "name": "Tumakuru",
+    "place": "city",
+    "lon": 77.1006208,
+    "lat": 13.3400771,
+    "osm_id": 571400151
+  },
+  {
+    "name": "Panvel",
+    "place": "city",
+    "lon": 73.1221935,
+    "lat": 18.9895249,
+    "osm_id": 571736537
+  },
+  {
+    "name": "Kolhapur",
+    "place": "city",
+    "lon": 74.2405329,
+    "lat": 16.7028412,
+    "osm_id": 593878343
+  },
+  {
+    "name": "Hubballi",
+    "place": "city",
+    "lon": 75.1379848,
+    "lat": 15.3518378,
+    "osm_id": 670289984
+  },
+  {
+    "name": "Bengaluru",
+    "place": "city",
+    "lon": 77.590082,
+    "lat": 12.9767936,
+    "osm_id": 3401391999
+  },
+  {
+    "name": "Bijapur",
+    "place": "town",
+    "lon": 83.918163,
+    "lat": 19.5226993,
+    "osm_id": 13410884328
+  }
+]

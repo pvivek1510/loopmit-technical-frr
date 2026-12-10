@@ -1,0 +1,105 @@
+{
+  "source": "Local Geofabrik western-zone OSM PBF; railway=rail ways only; node-based approximate distances; OSM mapping is incomplete and not official right of way.",
+  "rail_ways_in_bbox": 647,
+  "rail_nodes_in_bbox": 5193,
+  "rows": [
+    {
+      "spine": "western_s0",
+      "chainage_km": 45,
+      "lon": 73.25609,
+      "lat": 18.94363,
+      "nearest_mapped_rail_node_km": 3.98
+    },
+    {
+      "spine": "western_s0",
+      "chainage_km": 55,
+      "lon": 73.34258,
+      "lat": 18.90918,
+      "nearest_mapped_rail_node_km": 2.27
+    },
+    {
+      "spine": "western_s0",
+      "chainage_km": 57,
+      "lon": 73.36127,
+      "lat": 18.90115,
+      "nearest_mapped_rail_node_km": 4.2
+    },
+    {
+      "spine": "western_s0",
+      "chainage_km": 60,
+      "lon": 73.38514,
+      "lat": 18.89057,
+      "nearest_mapped_rail_node_km": 4.96
+    },
+    {
+      "spine": "western_s0",
+      "chainage_km": 64,
+      "lon": 73.41926,
+      "lat": 18.87474,
+      "nearest_mapped_rail_node_km": 6.63
+    },
+    {
+      "spine": "western_s0",
+      "chainage_km": 68,
+      "lon": 73.4529,
+      "lat": 18.85827,
+      "nearest_mapped_rail_node_km": 9.46
+    },
+    {
+      "spine": "western_s0",
+      "chainage_km": 75,
+      "lon": 73.511,
+      "lat": 18.82751,
+      "nearest_mapped_rail_node_km": 7.7
+    },
+    {
+      "spine": "inland_s0",
+      "chainage_km": 45,
+      "lon": 73.24648,
+      "lat": 18.92632,
+      "nearest_mapped_rail_node_km": 2.67
+    },
+    {
+      "spine": "inland_s0",
+      "chainage_km": 55,
+      "lon": 73.3251,
+      "lat": 18.87766,
+      "nearest_mapped_rail_node_km": 0.06
+    },
+    {
+      "spine": "inland_s0",
+      "chainage_km": 57,
+      "lon": 73.34259,
+      "lat": 18.86609,
+      "nearest_mapped_rail_node_km": 1.14
+    },
+    {
+      "spine": "inland_s0",
+      "chainage_km": 60,
+      "lon": 73.36498,
+      "lat": 18.85095,
+      "nearest_mapped_rail_node_km": 0.35
+    },
+    {
+      "spine": "inland_s0",
+      "chainage_km": 64,
+      "lon": 73.39469,
+      "lat": 18.83035,
+      "nearest_mapped_rail_node_km": 2.71
+    },
+    {
+      "spine": "inland_s0",
+      "chainage_km": 68,
+      "lon": 73.4243,
+      "lat": 18.80934,
+      "nearest_mapped_rail_node_km": 5.27
+    },
+    {
+      "spine": "inland_s0",
+      "chainage_km": 75,
+      "lon": 73.47609,
+      "lat": 18.77186,
+      "nearest_mapped_rail_node_km": 3.08
+    }
+  ]
+}
