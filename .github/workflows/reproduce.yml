@@ -24,4 +24,5 @@ jobs:
       - run: python LoopMIT_FRR_Supporting_Data/verify_archive.py
       - run: python LoopMIT_FRR_Supporting_Data/work/render_frr_figures.py build/figures
       - run: python LoopMIT_FRR_Supporting_Data/work/rerun_ghat.py
+      - run: python LoopMIT_FRR_Supporting_Data/work/check_ghat_transition_controls.py --check --output build/ghat-transition-controls.json
       - run: python LoopMIT_FRR_Supporting_Data/work/optimize_low_relief_profile.py --output build/low-relief.json

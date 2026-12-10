@@ -7,7 +7,7 @@ from scipy.sparse import lil_matrix
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'outputs/corridor_study'
 sys.path.insert(0,str(ROOT/'work/pydeps'))
 V=700/3.6;G=9.81
-def solve(g,step_km,time_limit=50,max_cover=200,max_support=40,ordinary_endpoints=False,minimum_centreline_elevation_m=-500,switch_penalty_km=2,forced_covered_indices=(),forced_ordinary_indices=()):
+def solve(g,step_km,time_limit=50,max_cover=200,max_support=40,ordinary_endpoints=False,minimum_centreline_elevation_m=-500,switch_penalty_km=2,forced_covered_indices=(),forced_ordinary_indices=(),relative_gap=.03):
  n=len(g);ds=step_km*1000;up=.06*G/V**2*ds**2;down=.12*G/V**2*ds**2
  # x: y at nodes, binary covered flags, binary switches.
  N=3*n-1;M=2000.;rows=[];lower=[];upper=[]
@@ -34,7 +34,7 @@ def solve(g,step_km,time_limit=50,max_cover=200,max_support=40,ordinary_endpoint
  for i in forced_ordinary_indices:high[n+i]=0
  integrality=np.r_[np.zeros(n),np.ones(n),np.ones(n-1)]
  start=time.time()
- r=milp(c,integrality=integrality,bounds=Bounds(low,high),constraints=LinearConstraint(mat,lower,upper),options={'time_limit':time_limit,'mip_rel_gap':.03})
+ r=milp(c,integrality=integrality,bounds=Bounds(low,high),constraints=LinearConstraint(mat,lower,upper),options={'time_limit':time_limit,'mip_rel_gap':relative_gap})
  result={'status':int(r.status),'message':r.message,'runtime_s':round(time.time()-start,2),'node_spacing_km':step_km,'sample_count':n}
  if r.x is None:return result
  y=r.x[:n];z=r.x[n:2*n]>.5;grade=np.diff(y)/ds;acc=V**2*np.diff(y,2)/ds**2/G

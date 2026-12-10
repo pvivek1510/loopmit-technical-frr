@@ -6,6 +6,12 @@ This study uses an India-wide terrain atlas and a Mumbai–Bengaluru case study 
 
 ![Two sets of envelope failures at the finer terrain spacing, for western and inland Ghat profiles](docs/native-audit.png)
 
+## Controlled Ghat transition sensitivity
+
+The 16 matched cases cross four roof-cover ceilings (300, 320, 330 and 340 m), two switch penalties (2 and 10 km-equivalent), and two settings for the three gap nodes. All cases use the same 295 archived terrain samples at 100 m spacing. At the baseline penalty with the gap unconstrained, raising the ceiling from 300 to 340 m reduced switches from six to two and raised the covered count from 153 to 207. At 320 and 330 m, increasing only the penalty reduced switches from six to four. Forced gap closure was feasible only at 340 m among the tested ceilings. Covered counts describe sampled model flags.
+
+The [saved results](LoopMIT_FRR_Supporting_Data/outputs/corridor_study/ghat_transition_controlled_sensitivity.json) include solver status, mode flags and profiles for feasible cases. The rerun compares all 16 outcomes with the archive and requires no raster download.
+
 ## Reproduce the checks and figures
 
 Run these commands from the repository root with Python 3.12:
@@ -24,6 +30,7 @@ The archive check reads all 55,950 railway feature rows and their holdout metric
 
 ```sh
 python LoopMIT_FRR_Supporting_Data/work/rerun_ghat.py
+python LoopMIT_FRR_Supporting_Data/work/check_ghat_transition_controls.py --check --output build/ghat-transition-controls.json
 python LoopMIT_FRR_Supporting_Data/work/optimize_low_relief_profile.py --output build/low-relief.json
 python LoopMIT_FRR_Supporting_Data/work/evaluate_india_rail_ml.py --output build/rail-metrics.csv
 ```

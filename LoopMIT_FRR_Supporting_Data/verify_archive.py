@@ -143,6 +143,37 @@ def corridor_checks():
     assert (cases[340]["covered_nodes"], cases[340]["mode_changes"]) == (207, 2)
     assert len(cases[340]["groups_km"]) == 1
 
+    controlled = read_json("ghat_transition_controlled_sensitivity")
+    gap = controlled["forced_gap_indices_zero_based"]
+    assert gap == [195, 196, 197] and controlled["sample_count"] == 295
+    assert controlled["spacing_km"] == .1
+    matched = {(r["maximum_roof_cover_m"], r["switch_penalty_km_equivalent"],
+                r["gap_forced_covered"]): r for r in controlled["rows"]}
+    expected = {
+        300: [(153, 6), (153, 6), None, None],
+        320: [(153, 6), (200, 4), None, None],
+        330: [(153, 6), (200, 4), None, None],
+        340: [(207, 2), (207, 2), (207, 2), (207, 2)],
+    }
+    assert len(matched) == len(controlled["rows"]) == 16
+    for ceiling, outcomes in expected.items():
+        for (forced, penalty), counts in zip(
+            ((False, 2), (False, 10), (True, 2), (True, 10)), outcomes
+        ):
+            row = matched[ceiling, penalty, forced]
+            if counts is None:
+                assert row["status"] == 2 and "tube_m" not in row
+                continue
+            assert row["status"] == 0 and row["independent_check"]
+            tube, ground, flags = profile_checks(
+                {**row, "ground_m": shift["ground_m"]}, .1, 10, 40, ceiling
+            )
+            assert min(tube) >= -1e-6 and not (flags[0] or flags[-1])
+            assert (flags.sum(), np.count_nonzero(np.diff(flags))) == counts
+            assert (row["covered_node_count"], row["mode_changes"]) == counts
+            assert np.all(flags[gap] == (ceiling == 340))
+            assert isclose(max((ground-tube-2)[flags]), row["maximum_actual_cover_m"])
+
     low = read_json("low_relief_near_surface_profiles")["results"]
     assert len(low) == 12
     for case in low:
